@@ -7,7 +7,6 @@
   const bgMusic = document.getElementById('bg-music');
   const musicToggleBtn = document.getElementById('music-toggle-btn');
   const utamaFixedBg = document.getElementById('utama-fixed-bg');
-  const utamaFrontFrame = document.getElementById('utama-front-frame');
   const slidesContainer = document.getElementById('slides-container');
   const toastBanner = document.getElementById('toast-banner');
 
@@ -250,9 +249,6 @@
     startBackgroundMusic();
     if (utamaFixedBg) {
       utamaFixedBg.classList.add('is-visible');
-    }
-    if (utamaFrontFrame) {
-      utamaFrontFrame.classList.add('is-visible');
     }
     slidesContainer.classList.add('is-unlocked');
     slidesContainer.setAttribute('aria-hidden', 'false');

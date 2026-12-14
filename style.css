@@ -115,33 +115,12 @@ textarea {
   z-index: 1;
   pointer-events: none;
   opacity: 0;
-  background: #06132b url('bgutaama.jpg') center center / 100% 100% no-repeat;
+  background: url('bgutaama.jpg') center center / 100% 100% no-repeat;
   transition: opacity 0.55s ease;
 }
 
 .utama-fixed-bg.is-visible {
-  opacity: 1;
-}
-
-/* Ornamen sudut emas bgutaama dikirim ke lapisan depan (sent to front) agar tidak tertindih elemen saat di-scroll */
-.utama-front-frame {
-  position: fixed;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 100%;
-  max-width: var(--shell-max-w);
-  height: 100vh;
-  height: 100dvh;
-  z-index: 30;
-  pointer-events: none;
-  opacity: 0;
-  background: url('bgutaama-corners.png') center center / 100% 100% no-repeat;
-  transition: opacity 0.55s ease;
-}
-
-.utama-front-frame.is-visible {
-  opacity: 1;
+  opacity: 0.48;
 }
 
 .bugis-corner-frame {
@@ -889,12 +868,96 @@ textarea {
   color: rgba(240, 247, 255, 0.9);
 }
 
-/* ---------------- SLIDE 3: Data Mempelai (Gambar Besar) ---------------- */
+/* ---------------- SLIDE 3: Data Mempelai (Kartu Oval Transparan Putih) ---------------- */
 .slide-3-content {
-  gap: 18px;
+  gap: 20px;
+}
+
+.couple-oval-card {
+  position: relative;
+  width: 100%;
+  padding: 36px 20px 68px;
+  border-radius: 999px;
+  background: linear-gradient(
+    170deg,
+    rgba(255, 255, 255, 0.42) 0%,
+    rgba(255, 255, 255, 0.28) 50%,
+    rgba(255, 255, 255, 0.38) 100%
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1.5px solid rgba(255, 255, 255, 0.56);
+  box-shadow:
+    0 24px 56px rgba(3, 10, 26, 0.5),
+    inset 0 0 36px rgba(255, 255, 255, 0.18);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  overflow: hidden;
+}
+
+.couple-oval-card::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.couple-oval-card::after {
+  content: '';
+  position: absolute;
+  inset: -20% -40%;
+  background: linear-gradient(
+    115deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 65%
+  );
+  transform: translate3d(-65%, -45%, 0);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.couple-oval-card.reveal {
+  opacity: 0;
+  transform: translate3d(0, 42px, 0) scale(0.9);
+  transition:
+    opacity 1.15s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 1.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.couple-oval-card.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.couple-oval-card.reveal.is-visible::after {
+  animation: coupleOvalSheen 1.65s cubic-bezier(0.22, 1, 0.36, 1) 0.25s both;
+}
+
+@keyframes coupleOvalSheen {
+  0% {
+    opacity: 0;
+    transform: translate3d(-65%, -45%, 0);
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(65%, 45%, 0);
+  }
 }
 
 .bride-groom-card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -902,9 +965,77 @@ textarea {
   gap: 14px;
 }
 
+.couple-oval-card .portrait-frame-large.reveal {
+  opacity: 0;
+  transform: translate3d(0, 26px, 0) scale(0.84);
+  transition:
+    opacity 1.1s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.couple-oval-card .portrait-frame-large.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.couple-oval-card .person-info.reveal {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0) scale(0.94);
+  transition:
+    opacity 0.95s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 1.05s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.couple-oval-card .person-info.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.couple-oval-card .person-info {
+  max-width: 280px;
+}
+
+.couple-oval-card .person-name {
+  color: #081e47;
+  text-shadow: 0 1px 10px rgba(255, 255, 255, 0.55);
+}
+
+.couple-oval-card .person-parents {
+  color: #163266;
+  font-weight: 500;
+  text-shadow: 0 1px 8px rgba(255, 255, 255, 0.45);
+}
+
+.couple-bridge {
+  position: relative;
+  z-index: 2;
+}
+
+.couple-bridge.reveal {
+  opacity: 0;
+  transform: scale(0.68);
+  transition:
+    opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.couple-bridge.reveal.is-visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.couple-bridge span {
+  background: linear-gradient(90deg, transparent, rgba(11, 36, 81, 0.48), var(--gold-dark), rgba(11, 36, 81, 0.48), transparent);
+}
+
+.couple-bridge strong {
+  color: #0b2451;
+  text-shadow: 0 1px 10px rgba(255, 255, 255, 0.55);
+}
+
 .portrait-frame-large {
   position: relative;
-  width: min(88%, 336px);
+  width: min(90%, 324px);
 }
 
 .portrait-gold-rim {
@@ -1589,13 +1720,18 @@ textarea {
   .motion-slide,
   .marquee-bg-track,
   .swipe-chevrons i,
-  .scroll-cue {
+  .scroll-cue,
+  .couple-oval-card.reveal.is-visible::after {
     animation: none;
   }
   .motion-slide.slide-a {
     opacity: 1;
   }
-  .reveal {
+  .reveal,
+  .couple-oval-card.reveal,
+  .couple-oval-card .portrait-frame-large.reveal,
+  .couple-oval-card .person-info.reveal,
+  .couple-bridge.reveal {
     opacity: 1;
     transform: none;
     transition: none;
