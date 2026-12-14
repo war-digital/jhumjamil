@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#071630" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Undangan Pernikahan — Jumriana &amp; Muhammad Jamil</title>
+  <meta name="description" content="Undangan Pernikahan Adat Bugis Jumriana, S.Pd.,Gr &amp; Muhammad Jamil, S.Pi — Minggu, 03 Januari 2027" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Desktop ambient royal backdrop -->
+  <div class="desktop-backdrop" aria-hidden="true"></div>
+
+  <!-- Main responsive mobile-first shell -->
+  <div class="app-shell" id="app-shell">
+
+    <!-- =========================================================
+         COVER UTAMA: Video Background + Kartu Oval + Geser ke Kanan
+         ========================================================= -->
+    <section class="cover-screen cover-1 is-active" id="cover-1" aria-label="Cover Utama Undangan">
+      <video
+        id="cover-video"
+        class="cover-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        webkit-playsinline
+        preload="auto"
+        poster="bg1.jpg"
+      >
+        <source src="videobg.mp4" type="video/mp4" />
+      </video>
+
+      <div class="bugis-corner-frame" aria-hidden="true"></div>
+
+      <div class="cover-1-inner">
+        <!-- Kartu Transparan Oval -->
+        <div class="oval-glass-card">
+          <div class="oval-ornament-top" aria-hidden="true">
+            <svg viewBox="0 0 120 28" class="bugis-crest-svg">
+              <path d="M10 20 Q35 4 60 14 Q85 4 110 20" fill="none" stroke="currentColor" stroke-width="1.4" />
+              <path d="M60 2 L66 11 L60 20 L54 11 Z" fill="currentColor" opacity="0.88" />
+              <circle cx="32" cy="14" r="2.2" fill="currentColor" />
+              <circle cx="88" cy="14" r="2.2" fill="currentColor" />
+            </svg>
+          </div>
+
+          <p class="oval-subtitle">Undangan</p>
+          <h1 class="oval-monogram">J &amp; J</h1>
+
+          <div class="oval-divider" aria-hidden="true"></div>
+          <p class="oval-date">03 · 01 · 2027</p>
+
+          <div class="oval-ornament-bottom" aria-hidden="true">
+            <svg viewBox="0 0 120 28" class="bugis-crest-svg">
+              <path d="M10 8 Q35 24 60 14 Q85 24 110 8" fill="none" stroke="currentColor" stroke-width="1.4" />
+              <circle cx="60" cy="16" r="2.5" fill="currentColor" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Tombol Geser ke Kanan untuk Membuka -->
+        <div class="swipe-unlock-wrap">
+          <div
+            class="swipe-track"
+            id="swipe-track"
+            role="slider"
+            tabindex="0"
+            aria-label="Geser ke kanan untuk membuka undangan"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+          >
+            <div class="swipe-fill" id="swipe-fill"></div>
+            <div class="swipe-label" id="swipe-label">
+              <span>Geser ke kanan untuk membuka</span>
+              <span class="swipe-chevrons" aria-hidden="true">
+                <i>›</i><i>›</i><i>›</i>
+              </span>
+            </div>
+            <div class="swipe-thumb" id="swipe-thumb" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 6 15 12 9 18"></polyline>
+              </svg>
+            </div>
+          </div>
+          <p class="swipe-hint">Atau ketuk dua kali / tekan Enter untuk membuka</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         COVER KEDUA: bg1, bg2, bg3 Motion Halus + Tamu + Open
+         ========================================================= -->
+    <section class="cover-screen cover-2" id="cover-2" aria-label="Cover Kedua Undangan" aria-hidden="true">
+      <div class="motion-slideshow" aria-hidden="true">
+        <div class="motion-slide slide-a" style="background-image: url('bg1.jpg');"></div>
+        <div class="motion-slide slide-b" style="background-image: url('bg2.jpg');"></div>
+        <div class="motion-slide slide-c" style="background-image: url('bg3.jpg');"></div>
+      </div>
+
+      <div class="bugis-corner-frame" aria-hidden="true"></div>
+
+      <div class="cover-2-inner">
+        <!-- Sisi Atas -->
+        <header class="cover-2-top">
+          <p class="eyebrow-text">The Wedding Of</p>
+          <h2 class="couple-script-title">Jhum &amp; Jamil</h2>
+          <div class="gold-hairline" aria-hidden="true"></div>
+        </header>
+
+        <!-- Sisi Bawah -->
+        <footer class="cover-2-bottom">
+          <div class="guest-glass-box">
+            <span class="guest-prefix">Kepada Yth. Bapak/Ibu/Saudara/i</span>
+            <p class="guest-name" id="guest-name-display">Tamu Undangan</p>
+          </div>
+
+          <button type="button" class="btn-open-aesthetic" id="btn-open-invitation">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>Open Invitation</span>
+          </button>
+        </footer>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         UNIFIED MAIN BACKGROUND (bgutaama.jpg di belakang + sudut emas di depan)
+         ========================================================= -->
+    <div class="utama-fixed-bg" id="utama-fixed-bg" aria-hidden="true"></div>
+    <div class="utama-front-frame" id="utama-front-frame" aria-hidden="true"></div>
+
+    <!-- =========================================================
+         MAIN INVITATION SLIDES (Slide 1 s/d Slide 7)
+         ========================================================= -->
+    <main class="slides-container" id="slides-container" aria-hidden="true">
+
+      <!-- SLIDE 1: bgutaama.jpg + bg6.jpg + Countdown -->
+      <section class="slide slide-1" id="slide-1" data-slide-index="1">
+        <div class="slide-content slide-1-content">
+          <div class="slide-1-top reveal">
+            <p class="invited-kicker">You Are Invited To The Wedding Of</p>
+            <h2 class="invited-names">Jumriana dan Jamil</h2>
+            <div class="bugis-divider" aria-hidden="true">
+              <span></span><i>◆</i><span></span>
+            </div>
+          </div>
+
+          <div class="slide-1-photo-card reveal">
+            <img src="bg6.jpg" alt="Jumriana dan Muhammad Jamil dalam busana adat Bugis" class="slide-1-photo-img" loading="eager" />
+          </div>
+
+          <div class="slide-1-bottom reveal">
+            <p class="countdown-date-badge">Minggu, 03 Januari 2027</p>
+            <div class="countdown-grid" id="countdown-grid" aria-label="Hitung mundur menuju acara pernikahan">
+              <div class="cd-box">
+                <span class="cd-num" id="cd-days">00</span>
+                <span class="cd-label">Hari</span>
+              </div>
+              <div class="cd-box">
+                <span class="cd-num" id="cd-hours">00</span>
+                <span class="cd-label">Jam</span>
+              </div>
+              <div class="cd-box">
+                <span class="cd-num" id="cd-minutes">00</span>
+                <span class="cd-label">Menit</span>
+              </div>
+              <div class="cd-box">
+                <span class="cd-num" id="cd-seconds">00</span>
+                <span class="cd-label">Detik</span>
+              </div>
+            </div>
+            <p class="scroll-cue" aria-hidden="true">Gulir ke bawah ↓</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 2: bgutaama.jpg + bg9.jpg + Surah Ar-Rum -->
+      <section class="slide slide-2" id="slide-2" data-slide-index="2">
+        <div class="slide-2-photo-frame reveal">
+          <img src="bg9.jpg" alt="Potret Jumriana dan Muhammad Jamil" class="slide-2-photo" loading="lazy" />
+        </div>
+
+        <div class="slide-content slide-2-content">
+          <div class="surah-glass-card reveal">
+            <div class="surah-badge">QS. Ar-Rum : 21</div>
+            <p class="surah-arabic" dir="rtl" lang="ar">
+              وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِقَوْمٍ يَتَفَكَّرُونَ
+            </p>
+            <div class="gold-hairline short" aria-hidden="true"></div>
+            <p class="surah-translation">
+              “Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu isteri-isteri dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berfikir.”
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: Data Mempelai (bg11.jpg & bg12.jpg ukuran besar) -->
+      <section class="slide slide-3" id="slide-3" data-slide-index="3">
+        <div class="slide-content slide-3-content">
+          <header class="section-header reveal">
+            <p class="section-kicker">Bismillahirrahmanirrahim</p>
+            <h2 class="section-title">Mempelai Berbahagia</h2>
+            <p class="section-lead">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami:</p>
+          </header>
+
+          <!-- Mempelai Wanita -->
+          <article class="bride-groom-card">
+            <div class="portrait-frame-large reveal">
+              <div class="portrait-gold-rim">
+                <img src="bg11.jpg" alt="Jumriana, S.Pd.,Gr" class="portrait-img" loading="lazy" />
+              </div>
+              <span class="portrait-role-tag">Mempelai Wanita</span>
+            </div>
+            <div class="person-info reveal">
+              <h3 class="person-name">Jumriana, S.Pd.,Gr</h3>
+              <p class="person-parents">
+                Putri keempat Bapak Hi. Beddu Hi. Palleco dan Ibu Hj. Bahra Hi. Millong (Alm)
+              </p>
+            </div>
+          </article>
+
+          <div class="ampersand-divider reveal" aria-hidden="true">
+            <span></span>
+            <strong>&amp;</strong>
+            <span></span>
+          </div>
+
+          <!-- Mempelai Pria -->
+          <article class="bride-groom-card">
+            <div class="portrait-frame-large reveal">
+              <div class="portrait-gold-rim">
+                <img src="bg12.jpg" alt="Muhammad Jamil, S.Pi" class="portrait-img" loading="lazy" />
+              </div>
+              <span class="portrait-role-tag">Mempelai Pria</span>
+            </div>
+            <div class="person-info reveal">
+              <h3 class="person-name">Muhammad Jamil, S.Pi</h3>
+              <p class="person-parents">
+                Putra Pertama Bapak Baharuddin Menggong dan Ibu Rahmi Yappe Dg. Manessa
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: Rangkaian Acara (bg7, bg4, bg5 jalan ke kanan di atas bgutaama) -->
+      <section class="slide slide-4" id="slide-4" data-slide-index="4">
+        <div class="slide-content slide-4-content">
+          <header class="section-header reveal">
+            <p class="section-kicker">Save The Date</p>
+            <h2 class="section-title">Rangkaian Acara</h2>
+          </header>
+
+          <!-- Strip foto berjalan ke kanan secara halus tanpa tertutup kartu -->
+          <div class="marquee-card-window reveal" aria-label="Galeri foto prewedding berjalan">
+            <div class="marquee-bg-track">
+              <div class="marquee-bg-item"><img src="bg7.jpg" alt="Galeri Jumriana dan Muhammad Jamil" loading="lazy" /></div>
+              <div class="marquee-bg-item"><img src="bg4.jpg" alt="Galeri Jumriana dan Muhammad Jamil" loading="lazy" /></div>
+              <div class="marquee-bg-item"><img src="bg5.jpg" alt="Galeri Jumriana dan Muhammad Jamil" loading="lazy" /></div>
+              <div class="marquee-bg-item"><img src="bg7.jpg" alt="Galeri Jumriana dan Muhammad Jamil" loading="lazy" /></div>
+              <div class="marquee-bg-item"><img src="bg4.jpg" alt="Galeri Jumriana dan Muhammad Jamil" loading="lazy" /></div>
+              <div class="marquee-bg-item"><img src="bg5.jpg" alt="Galeri Jumriana dan Muhammad Jamil" loading="lazy" /></div>
+            </div>
+          </div>
+
+          <div class="events-stack">
+            <!-- Acara 1: Akad Nikah -->
+            <div class="event-glass-card reveal">
+              <div class="event-icon-crest" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </div>
+
+              <h3 class="event-name">Akad Nikah</h3>
+              <div class="gold-hairline short" aria-hidden="true"></div>
+
+              <div class="event-detail-list">
+                <div class="event-detail-item">
+                  <span class="detail-label">Hari &amp; Tanggal</span>
+                  <p class="detail-value">Minggu, 03 Januari 2027</p>
+                </div>
+
+                <div class="event-detail-item">
+                  <span class="detail-label">Waktu</span>
+                  <p class="detail-value">Pukul 10.00 WITA – Selesai</p>
+                </div>
+
+                <div class="event-detail-item">
+                  <span class="detail-label">Tempat</span>
+                  <p class="detail-value">
+                    Rumah Kediaman Mempelai Wanita<br />
+                    <span class="detail-subvalue">Jl. Lorong Gn Galang Dusun Kolondom</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Acara 2: Perjamuan -->
+            <div class="event-glass-card reveal">
+              <div class="event-icon-crest" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <polyline points="12 7 12 12 15.5 14"></polyline>
+                </svg>
+              </div>
+
+              <h3 class="event-name">Perjamuan</h3>
+              <div class="gold-hairline short" aria-hidden="true"></div>
+
+              <div class="event-detail-list">
+                <div class="event-detail-item">
+                  <span class="detail-label">Hari &amp; Tanggal</span>
+                  <p class="detail-value">Minggu, 03 Januari 2027</p>
+                </div>
+
+                <div class="event-detail-item">
+                  <span class="detail-label">Waktu</span>
+                  <p class="detail-value">Pukul 19.30 WITA – Selesai</p>
+                </div>
+
+                <div class="event-detail-item">
+                  <span class="detail-label">Tempat</span>
+                  <p class="detail-value">
+                    Rumah Kediaman Mempelai Wanita<br />
+                    <span class="detail-subvalue">Jl. Lorong Gn Galang Dusun Kolondom</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="event-actions reveal">
+            <button type="button" class="btn-gold-outline" id="btn-save-calendar">
+              Simpan ke Kalender
+            </button>
+            <button type="button" class="btn-glass-subtle" id="btn-copy-address" data-copy="Rumah kediaman mempelai wanita, Jl. Lorong Gn Galang Dusun Kolondom">
+              Salin Alamat
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALLERY WEDDING (Semua foto bg1 s/d bg12 tersusun estetik sebelum Wedding Gift) -->
+      <section class="slide slide-gallery" id="slide-gallery" data-slide-index="gallery">
+        <div class="slide-content slide-gallery-content">
+          <header class="section-header reveal">
+            <p class="section-kicker">Momen Bahagia</p>
+            <h2 class="section-title">Gallery Wedding</h2>
+            <p class="section-lead">Potret kebersamaan dalam balutan busana adat Bugis — ketuk foto untuk melihat lebih besar.</p>
+          </header>
+
+          <div class="gallery-editorial-grid">
+            <!-- Baris 1: Landscape Feature -->
+            <figure class="gallery-tile is-wide is-soft reveal" data-index="0">
+              <img src="bg6.jpg" alt="Potret Kebersamaan Jumriana dan Muhammad Jamil 1" loading="lazy" />
+            </figure>
+
+            <!-- Baris 2: Potret Solo Mempelai Berlengkungan Bugis -->
+            <figure class="gallery-tile is-arch reveal" data-index="1">
+              <img src="bg11.jpg" alt="Potret Jumriana dalam busana adat Bugis" loading="lazy" />
+            </figure>
+            <figure class="gallery-tile is-arch reveal" data-index="2">
+              <img src="bg12.jpg" alt="Potret Muhammad Jamil dalam busana adat Bugis" loading="lazy" />
+            </figure>
+
+            <!-- Baris 3: Duo Berdiri & Duduk -->
+            <figure class="gallery-tile is-portrait reveal" data-index="3">
+              <img src="bg1.jpg" alt="Potret Kebersamaan Jumriana dan Muhammad Jamil 2" loading="lazy" />
+            </figure>
+            <figure class="gallery-tile is-portrait reveal" data-index="4">
+              <img src="bg3.jpg" alt="Potret Kebersamaan Jumriana dan Muhammad Jamil 3" loading="lazy" />
+            </figure>
+
+            <!-- Baris 4: Landscape Feature 2 -->
+            <figure class="gallery-tile is-wide is-soft reveal" data-index="5">
+              <img src="bg9.jpg" alt="Potret Kebersamaan Jumriana dan Muhammad Jamil 4" loading="lazy" />
+            </figure>
+
+            <!-- Baris 5: Duo Pose Klasik -->
+            <figure class="gallery-tile is-portrait reveal" data-index="6">
+              <img src="bg2.jpg" alt="Potret Kebersamaan Jumriana dan Muhammad Jamil 5" loading="lazy" />
+            </figure>
+            <figure class="gallery-tile is-portrait reveal" data-index="7">
+              <img src="bg4.jpg" alt="Potret Kebersamaan Jumriana dan Muhammad Jamil 6" loading="lazy" />
+            </figure>
+
+            <!-- Baris 6: Duo Pose Klasik 2 -->
+            <figure class="gallery-tile is-portrait reveal" data-index="8">
+              <img src="bg5.jpg" alt="Potret Kebersamaan Jumriana dan Muhammad Jamil 7" loading="lazy" />
+            </figure>
+            <figure class="gallery-tile is-portrait reveal" data-index="9">
+              <img src="bg7.jpg" alt="Potret Kebersamaan Jumriana dan Muhammad Jamil 8" loading="lazy" />
+            </figure>
+
+            <!-- Baris 7: Penutup Galeri Berlengkungan -->
+            <figure class="gallery-tile is-arch reveal" data-index="10">
+              <img src="bg8.jpg" alt="Potret Kebersamaan Jumriana dan Muhammad Jamil 9" loading="lazy" />
+            </figure>
+            <figure class="gallery-tile is-arch reveal" data-index="11">
+              <img src="bg10.jpg" alt="Potret Muhammad Jamil dalam busana adat Bugis 2" loading="lazy" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 5: Wedding Gift (BRI Jumriana & Muhammad Jamil) -->
+      <section class="slide slide-5" id="slide-5" data-slide-index="5">
+        <div class="slide-content slide-5-content">
+          <header class="section-header reveal">
+            <p class="section-kicker">Tanda Kasih</p>
+            <h2 class="section-title">Wedding Gift</h2>
+            <p class="section-lead">
+              Doa restu Bapak/Ibu/Saudara/i merupakan karunia yang sangat berarti bagi kami. Namun apabila memberi adalah ungkapan tanda kasih, dapat disalurkan melalui rekening berikut:
+            </p>
+          </header>
+
+          <div class="gift-cards-stack">
+            <!-- Rekening 1 -->
+            <div class="bank-card reveal">
+              <div class="bank-card-top">
+                <span class="bank-badge">BANK BRI</span>
+                <span class="bank-chip" aria-hidden="true"></span>
+              </div>
+              <p class="bank-account-number" id="rek-1">522801035598536</p>
+              <div class="bank-card-bottom">
+                <div>
+                  <span class="bank-holder-label">Atas Nama</span>
+                  <p class="bank-holder-name">Jumriana</p>
+                </div>
+                <button type="button" class="btn-copy-rek" data-copy="522801035598536" data-owner="Jumriana">
+                  Salin No. Rek
+                </button>
+              </div>
+            </div>
+
+            <!-- Rekening 2 -->
+            <div class="bank-card reveal">
+              <div class="bank-card-top">
+                <span class="bank-badge">BANK BRI</span>
+                <span class="bank-chip" aria-hidden="true"></span>
+              </div>
+              <p class="bank-account-number" id="rek-2">522701026637535</p>
+              <div class="bank-card-bottom">
+                <div>
+                  <span class="bank-holder-label">Atas Nama</span>
+                  <p class="bank-holder-name">Muhammad Jamil</p>
+                </div>
+                <button type="button" class="btn-copy-rek" data-copy="522701026637535" data-owner="Muhammad Jamil">
+                  Salin No. Rek
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 6: Pesan dan Kesan -->
+      <section class="slide slide-6" id="slide-6" data-slide-index="6">
+        <div class="slide-content slide-6-content">
+          <header class="section-header reveal">
+            <p class="section-kicker">Doa &amp; Harapan</p>
+            <h2 class="section-title">Pesan dan Kesan</h2>
+            <p class="section-lead">Kirimkan ucapan, pesan, kesan, serta doa terbaik Anda untuk kedua mempelai.</p>
+          </header>
+
+          <form class="wishes-form reveal" id="wishes-form">
+            <div class="form-group">
+              <label for="wish-name">Nama Tamu</label>
+              <input type="text" id="wish-name" name="name" placeholder="Masukkan nama Anda" required maxlength="60" />
+            </div>
+
+            <div class="form-group">
+              <label for="wish-attendance">Konfirmasi Kehadiran</label>
+              <select id="wish-attendance" name="attendance">
+                <option value="Hadir">InsyaAllah Hadir</option>
+                <option value="Doa dari Jauh">Turut Berbahagia (Doa dari Jauh)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="wish-message">Pesan dan Kesan</label>
+              <textarea id="wish-message" name="message" rows="3" placeholder="Tuliskan pesan, kesan, dan doa restu..." required maxlength="350"></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit-wish">Kirim Pesan &amp; Kesan</button>
+          </form>
+
+          <div class="wishes-list-wrap reveal">
+            <div class="wishes-list-header">
+              <span>Ucapan Terbaru</span>
+              <span class="wishes-count" id="wishes-count">0 Ucapan</span>
+            </div>
+            <div class="wishes-list" id="wishes-list" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 7: Ungkapan Terima Kasih (bg8.jpg di atas bgutaama) -->
+      <section class="slide slide-7" id="slide-7" data-slide-index="7">
+        <div class="slide-content slide-7-content">
+          <div class="slide-7-photo-frame reveal">
+            <img src="bg8.jpg" alt="Jumriana dan Muhammad Jamil" class="slide-7-photo-img" loading="lazy" />
+          </div>
+
+          <div class="thanks-glass-card reveal">
+            <p class="section-kicker">Ungkapan Terima Kasih</p>
+            <h2 class="thanks-title">Terima Kasih</h2>
+            <div class="gold-hairline short" aria-hidden="true"></div>
+            <p class="thanks-body">
+              Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu kepada kedua mempelai. Atas perhatian, doa, dan kehadirannya, kami ucapkan terima kasih yang sebesar-besarnya.
+            </p>
+            <p class="thanks-salam">Wassalamu'alaikum Warahmatullahi Wabarakatuh</p>
+            <p class="thanks-signature">Jumriana &amp; Muhammad Jamil</p>
+            <p class="thanks-monogram">J &amp; J</p>
+
+            <button type="button" class="btn-back-top" id="btn-back-top">
+              Kembali ke Atas ↑
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Background Audio (musik.mp3) + Floating Music Control -->
+    <audio id="bg-music" src="musik.mp3" loop preload="auto"></audio>
+    <button
+      type="button"
+      class="music-toggle-btn"
+      id="music-toggle-btn"
+      aria-label="Putar atau jeda musik latar"
+      aria-pressed="false"
+    >
+      <svg class="icon-music-on" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 18V5l12-2v13"></path>
+        <circle cx="6" cy="18" r="3"></circle>
+        <circle cx="18" cy="16" r="3"></circle>
+      </svg>
+      <svg class="icon-music-off" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 18V5l12-2v13"></path>
+        <circle cx="6" cy="18" r="3"></circle>
+        <circle cx="18" cy="16" r="3"></circle>
+        <line x1="3" y1="3" x2="21" y2="21"></line>
+      </svg>
+    </button>
+
+    <!-- Toast Feedback -->
+    <div class="toast-banner" id="toast-banner" role="status" aria-live="polite"></div>
+
+    <!-- Gallery Lightbox Modal -->
+    <div class="gallery-lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau Foto Galeri" aria-hidden="true">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Tutup foto">&times;</button>
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Foto sebelumnya">&#8249;</button>
+      <figure class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="Pratinjau foto wedding" />
+        <figcaption class="lightbox-counter" id="lightbox-counter">1 / 12</figcaption>
+      </figure>
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Foto berikutnya">&#8250;</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
